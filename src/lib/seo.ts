@@ -56,6 +56,9 @@ export function buildMetadata({
             "max-video-preview": -1,
           },
         },
+    verification: {
+      google: "BO5X9mCuE2INISlpZtXoxXO2oyMiEU2KpuFeqhswvKs",
+    },
     alternates: { canonical: url },
     openGraph: {
       title: fullTitle,

@@ -93,6 +93,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en-IN">
+      <head>
+        <meta
+          name="google-site-verification"
+          content="BO5X9mCuE2INISlpZtXoxXO2oyMiEU2KpuFeqhswvKs"
+        />
+      </head>
       <body className={`${nunito.variable} ${playfair.variable} font-sans antialiased`}>
         <JsonLd data={[localBusinessSchema(), websiteSchema()]} />
         <Header />
