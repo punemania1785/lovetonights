@@ -1,0 +1,133 @@
+export type Review = {
+  id: string;
+  name: string;
+  initial: string;
+  location: string;
+  date: string;
+  rating: number;
+  text: string;
+  keyword: string;
+};
+
+export const reviews: Review[] = [
+  {
+    id: "r1",
+    name: "Arjun Mehta",
+    initial: "A",
+    location: "Koramangala, Bangalore",
+    date: "Nov 14, 2025",
+    rating: 5,
+    text: "Absolutely professional and discreet call girl service in Bangalore. Profiles are 100% genuine — the escort girl I met in Koramangala looked exactly like her photo. Best escort service Bangalore has. Highly recommended!",
+    keyword: "Escort Service Bangalore",
+  },
+  {
+    id: "r2",
+    name: "Rajesh Kumar",
+    initial: "R",
+    location: "Indiranagar, Bangalore",
+    date: "Dec 03, 2025",
+    rating: 5,
+    text: "Best Bangalore call girl service I've ever used. Privacy is top-notch and the Kannada call girl I booked was charming, sophisticated and punctual. Love To Nights delivers real call girls in Bangalore. No fake profiles whatsoever!",
+    keyword: "Kannada Call Girl",
+  },
+  {
+    id: "r3",
+    name: "Sanjay Patel",
+    initial: "S",
+    location: "Whitefield, Bangalore",
+    date: "Jan 07, 2026",
+    rating: 5,
+    text: "Great escort service in Bangalore with genuinely verified profiles. Searched for call girls in Bangalore near Whitefield and got delivery in under 40 minutes. Customer support is excellent.",
+    keyword: "Whitefield Call Girls",
+  },
+  {
+    id: "r4",
+    name: "Vikram Sharma",
+    initial: "V",
+    location: "MG Road, Bangalore",
+    date: "Jan 22, 2026",
+    rating: 5,
+    text: "Very impressed with the VIP call girls Bangalore selection. Listings are 100% authentic and the booking process is seamless. No advance payment needed, no hidden charges. Pure trust.",
+    keyword: "VIP Call Girls Bangalore",
+  },
+  {
+    id: "r5",
+    name: "Manish Desai",
+    initial: "M",
+    location: "Electronic City, Bangalore",
+    date: "Feb 10, 2026",
+    rating: 5,
+    text: "Excellent call girls in Bangalore service! Complete discretion guaranteed. The escort near Electronic City arrived on time, looked exactly like her photo, and was highly professional. Price was exactly ₹3,000/hr as promised.",
+    keyword: "Escort Girl in Bangalore",
+  },
+  {
+    id: "r6",
+    name: "Karan Tiwari",
+    initial: "K",
+    location: "HSR Layout, Bangalore",
+    date: "Feb 28, 2026",
+    rating: 5,
+    text: "Top-tier Bangalore call girls platform! Variety is amazing — Kannada call girl, housewife escorts, Russian escorts, college girls. Love To Nights is truly the #1 call girl service Bangalore.",
+    keyword: "Call Girl Service Bangalore",
+  },
+  {
+    id: "r7",
+    name: "Nikhil Rao",
+    initial: "N",
+    location: "Manyata Tech Park, Bangalore",
+    date: "Mar 15, 2026",
+    rating: 5,
+    text: "Five stars all the way! Professional, secure, and reliable escort service in Bangalore. Booked a VIP call girl near Manyata Tech Park — she arrived in 35 minutes, top class experience.",
+    keyword: "VIP Call Girls in Bangalore",
+  },
+  {
+    id: "r8",
+    name: "Deepak Anand",
+    initial: "D",
+    location: "BTM Layout, Bangalore",
+    date: "Apr 02, 2026",
+    rating: 5,
+    text: "Fantastic experience from start to finish. The call girls in Bangalore on this platform are genuine and beautiful. Impeccable escort service Bangalore — will definitely book again.",
+    keyword: "Call Girls Bangalore",
+  },
+  {
+    id: "r9",
+    name: "Aditya Bose",
+    initial: "A",
+    location: "Marathahalli, Bangalore",
+    date: "Apr 18, 2026",
+    rating: 5,
+    text: "Outstanding Bangalore escort service! Met a gorgeous local Kannada call girl — the experience was premium and memorable. Every profile detail was accurate. Truly the best escort service Bangalore 2026.",
+    keyword: "Kannada Call Girl Bangalore",
+  },
+  {
+    id: "r10",
+    name: "Pradeep Nair",
+    initial: "P",
+    location: "Jayanagar, Bangalore",
+    date: "May 05, 2026",
+    rating: 5,
+    text: "Couldn't be happier! The call girl service Bangalore platform is safe, secure, and delivers exactly as promised. The escort girl I booked was elegant and professional. A++++ rated!",
+    keyword: "VIP Call Girls in Bangalore",
+  },
+  {
+    id: "r11",
+    name: "Suresh Reddy",
+    initial: "S",
+    location: "Whitefield, Bangalore",
+    date: "July 10, 2026",
+    rating: 5,
+    text: "Booked a Bangalore call girl in July 2026. The companion arrived at my Whitefield hotel in 35 minutes. Real photos, zero advance payment, completely professional.",
+    keyword: "Whitefield Hotel Booking",
+  },
+  {
+    id: "r12",
+    name: "Anil Krishnan",
+    initial: "A",
+    location: "Indiranagar, Bangalore",
+    date: "July 16, 2026",
+    rating: 5,
+    text: "Tried Love To Nights for the first time in July 2026. Call girls in Bangalore on their platform are genuinely verified. Booked a Kannada companion for a dinner date in Indiranagar. Excellent service.",
+    keyword: "Indiranagar Dinner Date",
+  },
+];

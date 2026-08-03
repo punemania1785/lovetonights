@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0a0a0f;
+  --foreground: #f0ece4;
+  --gold: #d4a853;
+  --pink: #c45b8a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-nunito), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-playfair), Georgia, serif;
+  }
+}
+
+@layer components {
+  .container-main {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-gold px-6 py-3 font-semibold text-dark-950 transition-all duration-300 hover:bg-gold-light hover:shadow-gold;
+  }
+
+  .btn-whatsapp {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-[#25D366] px-6 py-3 font-semibold text-white transition-all duration-300 hover:bg-[#1ebe57] hover:shadow-lg;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-gold/40 bg-transparent px-6 py-3 font-semibold text-gold transition-all duration-300 hover:border-gold hover:bg-gold/10;
+  }
+
+  .section-pad {
+    @apply py-14 sm:py-20;
+  }
+
+  .card-dark {
+    @apply rounded-2xl border border-white/5 bg-card-gradient p-6 shadow-card backdrop-blur-sm;
+  }
+
+  .text-gradient-gold {
+    @apply bg-gold-shine bg-clip-text text-transparent;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-md px-2.5 py-0.5 text-xs font-bold uppercase tracking-wide;
+  }
+
+  .badge-online {
+    @apply badge bg-emerald-500/20 text-emerald-400;
+  }
+
+  .badge-vip {
+    @apply badge bg-gold/20 text-gold;
+  }
+
+  .badge-new {
+    @apply badge bg-pink-deep/20 text-pink-soft;
+  }
+
+  .prose-dark {
+    @apply text-white/70 leading-relaxed;
+  }
+
+  .prose-dark h2 {
+    @apply mb-4 mt-10 text-2xl font-bold text-white sm:text-3xl;
+  }
+
+  .prose-dark h3 {
+    @apply mb-3 mt-8 text-xl font-semibold text-gold;
+  }
+
+  .prose-dark p {
+    @apply mb-4;
+  }
+
+  .prose-dark a {
+    @apply text-gold underline-offset-2 hover:underline;
+  }
+
+  .prose-dark ul {
+    @apply mb-4 list-disc space-y-2 pl-5;
+  }
+}
+
+/* FAQ accordion */
+.faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+
+.faq-answer.open {
+  grid-template-rows: 1fr;
+}
+
+.faq-answer > div {
+  overflow: hidden;
+}
+
+/* Hide scrollbar for horizontal scroll areas */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
