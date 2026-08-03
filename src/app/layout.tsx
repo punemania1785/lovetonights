@@ -75,6 +75,9 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
+  verification: {
+    google: "BO5X9mCuE2INISlpZtXoxXO2oyMiEU2KpuFeqhswvKs",
+  },
   category: "adult companionship",
   formatDetection: {
     telephone: true,
